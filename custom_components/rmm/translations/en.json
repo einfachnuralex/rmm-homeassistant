@@ -1,0 +1,41 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to RMM Server",
+        "data": {
+          "server_url": "Server URL",
+          "api_key": "API Key",
+          "poll_interval": "Poll interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to the RMM server. Check the URL.",
+      "invalid_api_key": "Invalid API key."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Manage Custom Commands",
+        "description": "Add or remove commands. Each command creates a button for every client.",
+        "data": {
+          "action": "Action",
+          "poll_interval": "Poll interval (seconds)"
+        }
+      },
+      "add_command": {
+        "title": "Add Custom Command",
+        "data": {
+          "name": "Button name",
+          "command": "Shell command"
+        }
+      }
+    },
+    "error": {
+      "name_required": "Name cannot be empty.",
+      "command_required": "Command cannot be empty."
+    }
+  }
+}
